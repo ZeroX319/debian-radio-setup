@@ -1,4 +1,4 @@
-# RF-OS Setup Script
+# Debian Radio Setup Script
 
 Installs a DragonOS-like core RF/SDR tool set on Debian or ParrotOS, on ARM64 or AMD64,
 using packages from the distribution's own repositories wherever possible.
